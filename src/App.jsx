@@ -32,7 +32,7 @@ function App() {
       <Header portal={isPortal} />
       {page}
       <Footer />
-      <DownloadPrompt />
+      <DownloadPrompt path={path} />
     </div>
   )
 }
